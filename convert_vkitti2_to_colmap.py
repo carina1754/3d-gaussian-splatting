@@ -297,7 +297,7 @@ def main():
     parser = argparse.ArgumentParser(description="Convert vKITTI2 to COLMAP format")
     parser.add_argument("--vkitti2_root", type=str, required=True,
                         help="Root directory of vKITTI2 dataset")
-    parser.add_argument("--scene", type=str, default="all",
+    parser.add_argument("--scene", type=str, default="Scene20",
                         help="Scene name (Scene01, Scene02, ...) or 'all' for every scene")
     parser.add_argument("--variation", type=str, default="angles",
                         help="'angles' (clone+deg variants), 'all' (every variation), or a specific name")
